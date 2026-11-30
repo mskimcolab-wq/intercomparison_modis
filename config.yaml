@@ -1,0 +1,11 @@
+# Proposed settings; not consumed by the synthetic example.
+region:
+  west: 115
+  south: 23
+  east: 145
+  north: 49
+  grid_resolution_m: 500
+matchup:
+  max_time_difference_minutes: 30 # illustrative, validate scientifically
+  reference_sensor: MODIS_Aqua
+  target_sensor: GOCI-II

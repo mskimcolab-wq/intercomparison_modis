@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.netrc
+*.nc
+*.hdf
+*.h5
+/data/*
+!/data/README.md
+/results/*
+!/results/README.md
